@@ -44,10 +44,10 @@ export default function ExpenseRatioPage() {
         ]}
       />
       <div className="container mx-auto max-w-6xl px-4 pb-12 pt-8">
-        <h1 className="mb-3 font-display text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mb-3 font-display text-3xl font-bold text-ink md:text-4xl">
           Expense ratio calculator
         </h1>
-        <p className="mb-8 max-w-2xl text-lg text-white/80">
+        <p className="mb-8 max-w-2xl text-lg text-ink/70">
           Put two expense ratios side by side on the same contribution plan and see how much wealth
           higher fees quietly remove.
         </p>
@@ -55,7 +55,7 @@ export default function ExpenseRatioPage() {
         <ExpenseRatioCalculator />
 
         <section className="mt-14 grid gap-10 md:grid-cols-2 md:items-center">
-          <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+          <div className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200">
             <Image
               src={BRAND_FEATURE_2}
               alt="Comparison graphic of low vs high expense ratio impact on portfolio value"
@@ -65,15 +65,15 @@ export default function ExpenseRatioPage() {
             />
           </div>
           <div>
-            <h2 className="mb-4 font-display text-2xl font-bold text-white">
+            <h2 className="mb-4 font-display text-2xl font-bold text-ink">
               Tiny fees, large dollar differences
             </h2>
-            <p className="mb-4 leading-relaxed text-white/80">
+            <p className="mb-4 leading-relaxed text-ink/70">
               A 0.70 percentage-point gap does not look dramatic on a fund fact sheet. Over 20–30
               years of compounding, it can mean a large gap in ending balance — money that never
               leaves your brokerage statement as a line item called “fee.”
             </p>
-            <p className="leading-relaxed text-white/75">
+            <p className="leading-relaxed text-ink/65">
               Read{" "}
               <Link href="/blog/expense-ratio-explained" className="text-violet-soft underline">
                 expense ratio explained

@@ -3,28 +3,28 @@
 @tailwind utilities;
 
 :root {
-  --foreground-rgb: 230, 244, 238;
-  --background-start-rgb: 3, 10, 8;
-  --background-end-rgb: 1, 5, 4;
-  --accent: #12a876;
-  --brand: #030a08;
-  --pink: #12a876;
-  --violet: #12a876;
-  --mint: #78e0b8;
-  --gold: #e0a030;
-  --forest: #085840;
-  color-scheme: dark;
-  background-color: #030a08;
+  --foreground-rgb: 11, 31, 24;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 244, 249, 246;
+  --accent: #0f9a6a;
+  --brand: #ffffff;
+  --pink: #0f9a6a;
+  --violet: #0f9a6a;
+  --mint: #34b887;
+  --gold: #b7791f;
+  --forest: #0a7a56;
+  color-scheme: light;
+  background-color: #ffffff;
 }
 
 html {
-  background-color: #030a08;
+  background-color: #ffffff;
 }
 
 body {
   color: rgb(var(--foreground-rgb));
-  background-color: #030a08;
-  background: #030a08;
+  background-color: #ffffff;
+  background: #ffffff;
 }
 
 img {
@@ -62,21 +62,21 @@ footer {
 @keyframes float-glow {
   0%, 100% {
     transform: translate3d(0, 0, 0);
-    opacity: 0.45;
+    opacity: 0.35;
   }
   50% {
     transform: translate3d(0, -10px, 0);
-    opacity: 0.8;
+    opacity: 0.65;
   }
 }
 
 .site-atmosphere {
-  background-color: #030a08;
+  background-color: #ffffff;
   background-image:
-    radial-gradient(ellipse 90% 60% at 12% -10%, rgba(18, 168, 118, 0.14), transparent 55%),
-    radial-gradient(ellipse 80% 50% at 90% 0%, rgba(8, 88, 64, 0.22), transparent 52%),
-    radial-gradient(ellipse 70% 45% at 50% 110%, rgba(224, 160, 48, 0.05), transparent 55%),
-    linear-gradient(180deg, #05110d 0%, #030a08 40%, #010504 100%);
+    radial-gradient(ellipse 90% 60% at 12% -10%, rgba(15, 154, 106, 0.1), transparent 55%),
+    radial-gradient(ellipse 80% 50% at 90% 0%, rgba(10, 122, 86, 0.08), transparent 52%),
+    radial-gradient(ellipse 70% 45% at 50% 110%, rgba(183, 121, 31, 0.05), transparent 55%),
+    linear-gradient(180deg, #ffffff 0%, #f7fbf9 45%, #eef5f1 100%);
 }
 
 .hero-glow {
@@ -84,7 +84,7 @@ footer {
 }
 
 .brand-gradient-text {
-  background: linear-gradient(120deg, #78e0b8 0%, #12a876 45%, #1fa87a 100%);
+  background: linear-gradient(120deg, #0a7a56 0%, #0f9a6a 45%, #12a876 100%);
   background-size: 200% 200%;
   -webkit-background-clip: text;
   background-clip: text;
@@ -104,17 +104,17 @@ a {
 .calc-input {
   width: 100%;
   border-radius: 0.5rem;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background: #0a1814;
+  border: 1px solid #d5e3dc;
+  background: #ffffff;
   padding: 0.625rem 0.75rem;
-  color: #fff;
+  color: #0b1f18;
   outline: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .calc-input:focus {
-  border-color: rgba(18, 168, 118, 0.65);
-  box-shadow: 0 0 0 1px rgba(18, 168, 118, 0.35);
+  border-color: rgba(15, 154, 106, 0.65);
+  box-shadow: 0 0 0 1px rgba(15, 154, 106, 0.35);
 }
 
 .calc-label {
@@ -124,5 +124,5 @@ a {
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(11, 31, 24, 0.55);
 }

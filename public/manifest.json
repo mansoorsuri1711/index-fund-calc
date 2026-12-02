@@ -4,8 +4,8 @@
   "description": "Free index fund calculator for investment growth, compounding, and expense ratios.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#030A08",
-  "theme_color": "#12A876",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F9A6A",
   "icons": [
     {
       "src": "/favicon.ico?v=20261023-ifc3",

@@ -169,7 +169,7 @@ function GrowthChart({ result }: { result: GrowthResult }) {
           y1={chart.plotBottom}
           x2={chart.width - CHART_PAD_R}
           y2={chart.plotBottom}
-          stroke="rgba(255,255,255,0.12)"
+          stroke="rgba(11,31,24,0.12)"
           strokeWidth="1"
         />
 
@@ -177,7 +177,7 @@ function GrowthChart({ result }: { result: GrowthResult }) {
         <path
           d={chart.contribPath}
           fill="none"
-          stroke="#E0A030"
+          stroke="#B7791F"
           strokeWidth="1.75"
           strokeDasharray="4 3"
           strokeLinecap="round"
@@ -186,7 +186,7 @@ function GrowthChart({ result }: { result: GrowthResult }) {
         <path
           d={chart.balancePath}
           fill="none"
-          stroke="#3ECF98"
+          stroke="#0F9A6A"
           strokeWidth="2.25"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -199,12 +199,12 @@ function GrowthChart({ result }: { result: GrowthResult }) {
               y1={CHART_PAD_T}
               x2={active.x}
               y2={chart.plotBottom}
-              stroke="rgba(255,255,255,0.25)"
+              stroke="rgba(11,31,24,0.2)"
               strokeWidth="1"
               strokeDasharray="3 3"
             />
-            <circle cx={active.x} cy={active.yBalance} r="4" fill="#3ECF98" stroke="#030A08" strokeWidth="2" />
-            <circle cx={active.x} cy={active.yContrib} r="3.5" fill="#E0A030" stroke="#030A08" strokeWidth="2" />
+            <circle cx={active.x} cy={active.yBalance} r="4" fill="#0F9A6A" stroke="#FFFFFF" strokeWidth="2" />
+            <circle cx={active.x} cy={active.yContrib} r="3.5" fill="#B7791F" stroke="#FFFFFF" strokeWidth="2" />
           </>
         )}
 
@@ -217,7 +217,7 @@ function GrowthChart({ result }: { result: GrowthResult }) {
               x={p.x}
               y={CHART_H - 8}
               textAnchor={anchor}
-              fill="rgba(255,255,255,0.5)"
+              fill="rgba(11,31,24,0.45)"
               fontSize="10"
             >
               {`Yr ${p.year}`}
@@ -226,19 +226,19 @@ function GrowthChart({ result }: { result: GrowthResult }) {
         })}
       </svg>
 
-      <div className="mt-2 rounded-xl border border-white/10 bg-white/[0.05] px-3 py-2.5">
+      <div className="mt-2 rounded-xl border border-slate-200 bg-white px-3 py-2.5">
         <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-xs font-semibold text-white">
+          <p className="text-xs font-semibold text-ink">
             {active ? `Year ${display.year}` : `Year ${display.year} (end)`}
           </p>
-          <div className="flex flex-wrap items-center gap-x-3 text-[11px] text-white/50">
+          <div className="flex flex-wrap items-center gap-x-3 text-[11px] text-ink/45">
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-0.5 w-3 rounded bg-[#3ECF98]" aria-hidden="true" />
+              <span className="h-0.5 w-3 rounded bg-[#0F9A6A]" aria-hidden="true" />
               Balance
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span
-                className="inline-block h-0 w-3 border-t border-dashed border-[#E0A030]"
+                className="inline-block h-0 w-3 border-t border-dashed border-[#B7791F]"
                 aria-hidden="true"
               />
               Contributions
@@ -247,19 +247,19 @@ function GrowthChart({ result }: { result: GrowthResult }) {
         </div>
         <dl className="grid grid-cols-3 gap-2 text-center sm:text-left">
           <div>
-            <dt className="text-[10px] uppercase tracking-wide text-white/45">Balance</dt>
-            <dd className="mt-0.5 text-sm font-semibold text-[#3ECF98]">
+            <dt className="text-[10px] uppercase tracking-wide text-ink/40">Balance</dt>
+            <dd className="mt-0.5 text-sm font-semibold text-[#0F9A6A]">
               {formatMoney(display.balance)}
             </dd>
           </div>
           <div>
-            <dt className="text-[10px] uppercase tracking-wide text-white/45">Contributed</dt>
-            <dd className="mt-0.5 text-sm font-semibold text-white">
+            <dt className="text-[10px] uppercase tracking-wide text-ink/40">Contributed</dt>
+            <dd className="mt-0.5 text-sm font-semibold text-ink">
               {formatMoney(display.contributed)}
             </dd>
           </div>
           <div>
-            <dt className="text-[10px] uppercase tracking-wide text-white/45">Growth</dt>
+            <dt className="text-[10px] uppercase tracking-wide text-ink/40">Growth</dt>
             <dd className="mt-0.5 text-sm font-semibold text-gold">
               {formatMoney(display.growth)}
             </dd>
@@ -340,28 +340,28 @@ export default function IndexFundCalculator({
   }, [initial, contribution, years, expectedReturn, expense, frequency, hideExpense]);
 
   const shellClass = framed
-    ? "overflow-hidden rounded-2xl border border-white/10 bg-brand-soft/90 shadow-[0_24px_60px_-28px_rgba(18,168,118,0.35)]"
+    ? "overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_24px_60px_-28px_rgba(15,154,106,0.18)]"
     : "";
 
   const fieldClass =
-    "w-full rounded-xl border border-white/15 bg-[#0a1814] px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-violet/60 focus:bg-[#0c1e19] focus:ring-2 focus:ring-violet/30";
-  const labelClass = "mb-1.5 block text-sm font-medium text-white/80";
+    "w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-ink outline-none transition placeholder:text-ink/35 focus:border-violet/60 focus:bg-white focus:ring-2 focus:ring-violet/30";
+  const labelClass = "mb-1.5 block text-sm font-medium text-ink/70";
 
   return (
     <div className={shellClass}>
       {showHeader && (
-        <div className="border-b border-white/10 px-5 py-4 sm:px-6">
-          <TitleTag className="font-display text-xl font-bold text-white sm:text-2xl">
+        <div className="border-b border-slate-200 px-5 py-4 sm:px-6">
+          <TitleTag className="font-display text-xl font-bold text-ink sm:text-2xl">
             {title}
           </TitleTag>
-          <p className="mt-1 text-sm text-white/70">{subtitle}</p>
+          <p className="mt-1 text-sm text-ink/60">{subtitle}</p>
         </div>
       )}
 
       <div className="flex w-full flex-col gap-4">
         <div className="grid w-full grid-cols-1 items-stretch gap-4 md:grid-cols-2 md:gap-5">
           <form
-            className="flex h-full flex-col space-y-4 rounded-2xl border border-white/10 bg-white/[0.05] p-4 sm:p-5"
+            className="flex h-full flex-col space-y-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5"
             onSubmit={(e) => e.preventDefault()}
             aria-labelledby={`${formId}-heading`}
           >
@@ -412,7 +412,7 @@ export default function IndexFundCalculator({
                     className={`flex-1 rounded-xl px-3 py-2.5 text-sm font-semibold capitalize transition ${
                       frequency === f
                         ? "bg-gradient-to-r from-violet to-teal text-white"
-                        : "border border-white/15 text-white/80 hover:border-white/30"
+                        : "border border-slate-200 text-ink/70 hover:border-slate-300"
                     }`}
                   >
                     {f}
@@ -469,54 +469,54 @@ export default function IndexFundCalculator({
                   onChange={(e) => setExpense(e.target.value)}
                   className={fieldClass}
                 />
-                <p className="mt-1.5 text-xs text-white/50">
+                <p className="mt-1.5 text-xs text-ink/45">
                   Typical broad-market index funds: ~0.03%–0.20%. Higher fees compound against you.
                 </p>
               </div>
             )}
           </form>
 
-          <div className="flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.05] p-4 sm:p-5">
+          <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
             <p className="mb-4 text-sm font-medium uppercase tracking-wide text-violet-soft">
               Projected results
             </p>
             {result ? (
               <>
-                <p className="font-display text-3xl font-bold text-white sm:text-4xl">
+                <p className="font-display text-3xl font-bold text-ink sm:text-4xl">
                   {formatMoney(result.finalBalance)}
                 </p>
-                <p className="mt-1 text-sm text-white/60">Estimated ending balance</p>
+                <p className="mt-1 text-sm text-ink/55">Estimated ending balance</p>
 
                 <GrowthChart result={result} />
 
                 <dl className="mt-auto grid grid-cols-1 gap-4 pt-4 min-[420px]:grid-cols-2">
-                  <div className="border-t border-white/10 pt-3">
-                    <dt className="text-xs uppercase tracking-wide text-white/50">
+                  <div className="border-t border-slate-200 pt-3">
+                    <dt className="text-xs uppercase tracking-wide text-ink/45">
                       Total contributed
                     </dt>
-                    <dd className="mt-1 text-lg font-semibold text-white">
+                    <dd className="mt-1 text-lg font-semibold text-ink">
                       {formatMoney(result.totalContributed)}
                     </dd>
                   </div>
-                  <div className="border-t border-white/10 pt-3">
-                    <dt className="text-xs uppercase tracking-wide text-white/50">
+                  <div className="border-t border-slate-200 pt-3">
+                    <dt className="text-xs uppercase tracking-wide text-ink/45">
                       Investment growth
                     </dt>
                     <dd className="mt-1 text-lg font-semibold text-teal">
                       {formatMoney(result.totalGrowth)}
                     </dd>
                   </div>
-                  <div className="border-t border-white/10 pt-3">
-                    <dt className="text-xs uppercase tracking-wide text-white/50">
+                  <div className="border-t border-slate-200 pt-3">
+                    <dt className="text-xs uppercase tracking-wide text-ink/45">
                       Effective net return
                     </dt>
-                    <dd className="mt-1 text-lg font-semibold text-white">
+                    <dd className="mt-1 text-lg font-semibold text-ink">
                       {formatPercent(result.effectiveAnnualReturn)}
                     </dd>
                   </div>
                   {!hideExpense && (
-                    <div className="border-t border-white/10 pt-3">
-                      <dt className="text-xs uppercase tracking-wide text-white/50">
+                    <div className="border-t border-slate-200 pt-3">
+                      <dt className="text-xs uppercase tracking-wide text-ink/45">
                         Fee drag vs 0% ER
                       </dt>
                       <dd className="mt-1 text-lg font-semibold text-gold">
@@ -527,23 +527,23 @@ export default function IndexFundCalculator({
                 </dl>
               </>
             ) : (
-              <p className="text-white/70">Enter valid numbers to see your projection.</p>
+              <p className="text-ink/60">Enter valid numbers to see your projection.</p>
             )}
           </div>
         </div>
 
         {showYearTable && result && result.years.length > 0 && (
-          <div className="w-full rounded-2xl border border-white/10">
+          <div className="w-full rounded-2xl border border-slate-200">
             <button
               type="button"
               onClick={() => setTableOpen((open) => !open)}
               aria-expanded={tableOpen}
               aria-controls={`${formId}-year-table`}
-              className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition hover:bg-white/[0.04]"
+              className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition hover:bg-slate-50"
             >
-              <span className="text-sm font-semibold text-white">
+              <span className="text-sm font-semibold text-ink">
                 Year-by-year breakdown
-                <span className="ml-2 font-normal text-white/50">
+                <span className="ml-2 font-normal text-ink/45">
                   ({result.years.length} years)
                 </span>
               </span>
@@ -566,10 +566,10 @@ export default function IndexFundCalculator({
             </button>
 
             {tableOpen && (
-              <div id={`${formId}-year-table`} className="overflow-x-auto border-t border-white/10">
+              <div id={`${formId}-year-table`} className="overflow-x-auto border-t border-slate-200">
                 <table className="w-full min-w-[420px] text-left text-sm">
                   <caption className="sr-only">Year-by-year index fund balance</caption>
-                  <thead className="bg-white/[0.06] text-xs uppercase tracking-wide text-white/60">
+                  <thead className="bg-slate-50 text-xs uppercase tracking-wide text-ink/55">
                     <tr>
                       <th scope="col" className="px-3 py-2.5 font-medium">
                         Year
@@ -587,11 +587,11 @@ export default function IndexFundCalculator({
                   </thead>
                   <tbody>
                     {result.years.map((row) => (
-                      <tr key={row.year} className="border-t border-white/10 text-white/80">
+                      <tr key={row.year} className="border-t border-slate-200 text-ink/70">
                         <td className="px-3 py-2">{row.year}</td>
                         <td className="px-3 py-2">{formatMoney(row.contributions)}</td>
                         <td className="px-3 py-2 text-teal">{formatMoney(row.interestEarned)}</td>
-                        <td className="px-3 py-2 font-medium text-white">
+                        <td className="px-3 py-2 font-medium text-ink">
                           {formatMoney(row.balance)}
                         </td>
                       </tr>

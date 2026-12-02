@@ -46,8 +46,8 @@ export default function ExpenseRatioCalculator() {
   }, [initial, contribution, years, expectedReturn, lowEr, highEr]);
 
   const fieldClass =
-    "w-full rounded-xl border border-white/15 bg-[#0a1814] px-3 py-2.5 text-white outline-none transition placeholder:text-white/35 focus:border-violet/60 focus:bg-[#0c1e19] focus:ring-2 focus:ring-violet/30";
-  const labelClass = "mb-1.5 block text-sm font-medium text-white/80";
+    "w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-ink outline-none transition placeholder:text-ink/35 focus:border-violet/60 focus:bg-white focus:ring-2 focus:ring-violet/30";
+  const labelClass = "mb-1.5 block text-sm font-medium text-ink/70";
 
   return (
     <div className="grid gap-6 lg:grid-cols-5 lg:gap-8">
@@ -140,7 +140,7 @@ export default function ExpenseRatioCalculator() {
       </form>
 
       <div className="lg:col-span-3">
-        <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-6">
+        <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
           <p className="mb-4 text-sm font-medium uppercase tracking-wide text-violet-soft">
             Fee impact comparison
           </p>
@@ -149,30 +149,30 @@ export default function ExpenseRatioCalculator() {
               <p className="font-display text-3xl font-bold text-gold sm:text-4xl">
                 {formatMoney(result.difference)}
               </p>
-              <p className="mt-1 text-sm text-white/60">
+              <p className="mt-1 text-sm text-ink/55">
                 Extra wealth kept with the lower expense ratio over the full timeline
               </p>
               <dl className="mt-6 grid gap-4 sm:grid-cols-2">
-                <div className="border-t border-white/10 pt-3">
-                  <dt className="text-xs uppercase tracking-wide text-white/50">
+                <div className="border-t border-slate-200 pt-3">
+                  <dt className="text-xs uppercase tracking-wide text-ink/45">
                     Balance @ {formatPercent(Number(lowEr))} ER
                   </dt>
                   <dd className="mt-1 text-lg font-semibold text-teal">
                     {formatMoney(result.low.finalBalance)}
                   </dd>
                 </div>
-                <div className="border-t border-white/10 pt-3">
-                  <dt className="text-xs uppercase tracking-wide text-white/50">
+                <div className="border-t border-slate-200 pt-3">
+                  <dt className="text-xs uppercase tracking-wide text-ink/45">
                     Balance @ {formatPercent(Number(highEr))} ER
                   </dt>
-                  <dd className="mt-1 text-lg font-semibold text-white">
+                  <dd className="mt-1 text-lg font-semibold text-ink">
                     {formatMoney(result.high.finalBalance)}
                   </dd>
                 </div>
               </dl>
             </>
           ) : (
-            <p className="text-white/70">Enter valid numbers to compare expense ratios.</p>
+            <p className="text-ink/60">Enter valid numbers to compare expense ratios.</p>
           )}
         </div>
       </div>

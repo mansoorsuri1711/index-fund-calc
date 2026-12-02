@@ -12,42 +12,42 @@ module.exports = {
         display: ['var(--font-sora)', 'var(--font-outfit)', 'sans-serif'],
       },
       colors: {
-        // Darker take on the calculator-icon palette (emerald + forest + gold)
+        // Light theme with emerald accents
         brand: {
-          DEFAULT: '#030A08',
-          deep: '#010504',
-          soft: '#071612',
-          glow: '#12A876',
+          DEFAULT: '#FFFFFF',
+          deep: '#06201A',
+          soft: '#F4F9F6',
+          glow: '#0F9A6A',
         },
-        mist: '#0A1A15',
-        blush: '#030A08',
-        ink: '#E6F4EE',
+        mist: '#EEF5F1',
+        blush: '#FAFCFA',
+        ink: '#0B1F18',
         pink: {
-          DEFAULT: '#12A876',
-          soft: '#3ECF98',
+          DEFAULT: '#0F9A6A',
+          soft: '#12A876',
           deep: '#0A7A56',
         },
         coral: {
-          DEFAULT: '#12A876',
+          DEFAULT: '#0F9A6A',
           deep: '#0A7A56',
         },
-        // Kept as "violet" token name for existing class usage — now emerald
+        // Kept as "violet" token name for existing class usage — emerald
         violet: {
-          DEFAULT: '#12A876',
-          soft: '#3ECF98',
+          DEFAULT: '#0F9A6A',
+          soft: '#0D8F62',
           deep: '#0A7A56',
         },
-        lilac: '#78E0B8',
+        lilac: '#34B887',
         teal: {
-          DEFAULT: '#1FA87A',
-          deep: '#0E8F68',
+          DEFAULT: '#0E8F68',
+          deep: '#0A7A56',
         },
-        sky: '#78E0B8',
-        gold: '#E0A030',
-        primary: '#030A08',
-        secondary: '#071612',
-        accent: '#12A876',
-        sunrise: '#E0A030',
+        sky: '#34B887',
+        gold: '#B7791F',
+        primary: '#FFFFFF',
+        secondary: '#F4F9F6',
+        accent: '#0F9A6A',
+        sunrise: '#B7791F',
       },
       keyframes: {
         'fade-up': {

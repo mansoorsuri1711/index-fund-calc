@@ -58,10 +58,10 @@ export default function ExpenseRatioExplainedPage() {
           datePublished={DATE}
           image={`${SITE_ORIGIN}${BRAND_FEATURE_2}`}
         />
-        <h1 className="mb-4 font-display text-3xl font-bold text-white md:text-4xl">{TITLE}</h1>
-        <p className="mb-6 text-sm text-white/50">Updated October 23, 2026 · 8 min read</p>
+        <h1 className="mb-4 font-display text-3xl font-bold text-ink md:text-4xl">{TITLE}</h1>
+        <p className="mb-6 text-sm text-ink/45">Updated October 23, 2026 · 8 min read</p>
 
-        <div className="relative mb-8 aspect-video overflow-hidden rounded-2xl border border-white/10">
+        <div className="relative mb-8 aspect-video overflow-hidden rounded-2xl border border-slate-200">
           <Image
             src={BRAND_FEATURE_2}
             alt="Visual explaining how expense ratios reduce index fund and ETF returns over time"
@@ -72,15 +72,15 @@ export default function ExpenseRatioExplainedPage() {
           />
         </div>
 
-        <div className="space-y-6 text-base leading-relaxed text-white/85">
+        <div className="space-y-6 text-base leading-relaxed text-ink/75">
           <p>
-            An <strong className="text-white">expense ratio</strong> is the annual percentage of a
+            An <strong className="text-ink">expense ratio</strong> is the annual percentage of a
             fund’s assets used to pay for management and operations. Vanguard, State Street, and
             investor-education sites emphasize it because the number looks small — 0.05% or 0.75% —
             while the long-term dollar effect is not.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">A simple way to think about it</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">A simple way to think about it</h2>
           <p>
             If markets return 8% and your fund charges 0.75%, your approximate net return before
             taxes and tracking error is closer to 7.25%. That gap compounds every year. On a
@@ -88,7 +88,7 @@ export default function ExpenseRatioExplainedPage() {
             bill — it simply never appears in your ending balance.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">Typical ranges</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Typical ranges</h2>
           <ul className="list-disc space-y-2 pl-5">
             <li>Broad U.S. equity index funds / ETFs: often well under 0.20%, sometimes near 0.03%</li>
             <li>Specialty or international funds: wider range depending on complexity</li>
@@ -99,7 +99,7 @@ export default function ExpenseRatioExplainedPage() {
             ratio on the official document is what matters.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">How to measure the damage</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">How to measure the damage</h2>
           <p>
             Run the same contribution plan twice — once with a low expense ratio and once with a
             high one — using the{" "}
@@ -117,7 +117,7 @@ export default function ExpenseRatioExplainedPage() {
             .
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">Fees are not the only cost</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Fees are not the only cost</h2>
           <p>
             Trading commissions (often zero now), bid-ask spreads on ETFs, and taxes on taxable
             accounts also matter. Still, expense ratio is the cost you can compare cleanly before
@@ -130,8 +130,8 @@ export default function ExpenseRatioExplainedPage() {
           <FaqSection title="Expense ratio FAQs" items={faqs} />
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-8 text-center">
-          <p className="mb-4 text-white/75">See the dollar gap on your timeline.</p>
+        <div className="mt-12 border-t border-slate-200 pt-8 text-center">
+          <p className="mb-4 text-ink/65">See the dollar gap on your timeline.</p>
           <CtaButton href="/expense-ratio-calculator" ariaLabel="Open expense ratio calculator" icon="arrow">
             OPEN FEE CALCULATOR
           </CtaButton>

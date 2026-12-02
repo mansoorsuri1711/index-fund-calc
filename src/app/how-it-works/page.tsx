@@ -75,15 +75,15 @@ export default function HowItWorksPage() {
         items={[{ label: "Home", href: "/" }, { label: "How It Works", href: "/how-it-works" }]}
       />
       <div className="container mx-auto max-w-4xl px-4 pb-12 pt-8">
-        <h1 className="mb-3 font-display text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mb-3 font-display text-3xl font-bold text-ink md:text-4xl">
           How the index fund calculator works
         </h1>
-        <p className="mb-8 text-lg text-white/80">
+        <p className="mb-8 text-lg text-ink/70">
           Index fund balances grow when contributions and market returns compound — after fees. Here
           is the math behind every projection on this site.
         </p>
 
-        <div className="relative mb-10 aspect-video overflow-hidden rounded-2xl border border-white/10">
+        <div className="relative mb-10 aspect-video overflow-hidden rounded-2xl border border-slate-200">
           <Image
             src={BRAND_FEATURE_3}
             alt="Illustration of compounding contributions over time in an index fund"
@@ -97,13 +97,13 @@ export default function HowItWorksPage() {
         <ol className="mb-12 space-y-6">
           {steps.map((s) => (
             <li key={s.title} className="border-t border-violet/30 pt-4">
-              <h2 className="font-display text-xl font-semibold text-white">{s.title}</h2>
-              <p className="mt-2 text-white/75">{s.body}</p>
+              <h2 className="font-display text-xl font-semibold text-ink">{s.title}</h2>
+              <p className="mt-2 text-ink/65">{s.body}</p>
             </li>
           ))}
         </ol>
 
-        <p className="mb-8 text-white/80">
+        <p className="mb-8 text-ink/70">
           New to indexing? Read{" "}
           <Link href="/blog/what-is-an-index-fund" className="text-violet-soft underline">
             what is an index fund

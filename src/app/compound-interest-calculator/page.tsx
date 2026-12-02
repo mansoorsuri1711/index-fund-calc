@@ -44,10 +44,10 @@ export default function CompoundInterestPage() {
         ]}
       />
       <div className="container mx-auto max-w-6xl px-4 pb-12 pt-8">
-        <h1 className="mb-3 font-display text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mb-3 font-display text-3xl font-bold text-ink md:text-4xl">
           Compound interest calculator
         </h1>
-        <p className="mb-8 max-w-2xl text-lg text-white/80">
+        <p className="mb-8 max-w-2xl text-lg text-ink/70">
           Estimate how starting capital and regular contributions grow when returns compound —
           the same math Investor.gov-style tools use for long-term savings.
         </p>
@@ -62,10 +62,10 @@ export default function CompoundInterestPage() {
 
         <section className="mt-14 grid gap-10 md:grid-cols-2 md:items-center">
           <div>
-            <h2 className="mb-4 font-display text-2xl font-bold text-white">
+            <h2 className="mb-4 font-display text-2xl font-bold text-ink">
               Why compounding rewards time in the market
             </h2>
-            <p className="leading-relaxed text-white/80">
+            <p className="leading-relaxed text-ink/70">
               Each year&apos;s gains become part of next year&apos;s base. Starting early — even with
               smaller contributions — often beats waiting for a larger lump sum later. Pair this
               tool with the{" "}
@@ -75,7 +75,7 @@ export default function CompoundInterestPage() {
               when you want to include expense ratios.
             </p>
           </div>
-          <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+          <div className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200">
             <Image
               src={BRAND_FEATURE_3}
               alt="Illustration of compound growth from starting investments early"

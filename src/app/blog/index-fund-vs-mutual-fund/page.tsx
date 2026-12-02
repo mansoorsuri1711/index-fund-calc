@@ -58,10 +58,10 @@ export default function IndexVsMutualPage() {
           datePublished={DATE}
           image={`${SITE_ORIGIN}${BRAND_FEATURE_3}`}
         />
-        <h1 className="mb-4 font-display text-3xl font-bold text-white md:text-4xl">{TITLE}</h1>
-        <p className="mb-6 text-sm text-white/50">Updated October 23, 2026 · 9 min read</p>
+        <h1 className="mb-4 font-display text-3xl font-bold text-ink md:text-4xl">{TITLE}</h1>
+        <p className="mb-6 text-sm text-ink/45">Updated October 23, 2026 · 9 min read</p>
 
-        <div className="relative mb-8 aspect-video overflow-hidden rounded-2xl border border-white/10">
+        <div className="relative mb-8 aspect-video overflow-hidden rounded-2xl border border-slate-200">
           <Image
             src={BRAND_FEATURE_3}
             alt="Side-by-side concept of index funds versus actively managed mutual funds"
@@ -72,41 +72,41 @@ export default function IndexVsMutualPage() {
           />
         </div>
 
-        <div className="space-y-6 text-base leading-relaxed text-white/85">
+        <div className="space-y-6 text-base leading-relaxed text-ink/75">
           <p>
-            Searches for <strong className="text-white">index fund vs mutual fund</strong> usually
+            Searches for <strong className="text-ink">index fund vs mutual fund</strong> usually
             mix two ideas: strategy (passive indexing vs active stock-picking) and wrapper (mutual
             fund vs ETF). Clarifying both helps you read fund fact sheets without confusion — the
             same distinction Fidelity, Navy Federal, and Bogleheads discussions keep revisiting.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">Quick comparison</h2>
-          <div className="overflow-x-auto rounded-xl border border-white/10">
+          <h2 className="font-display text-2xl font-bold text-ink">Quick comparison</h2>
+          <div className="overflow-x-auto rounded-xl border border-slate-200">
             <table className="w-full min-w-[480px] text-left text-sm">
-              <thead className="bg-white/[0.06] text-white/70">
+              <thead className="bg-slate-50 text-ink/60">
                 <tr>
                   <th className="px-3 py-2.5 font-medium">Topic</th>
                   <th className="px-3 py-2.5 font-medium">Index fund</th>
                   <th className="px-3 py-2.5 font-medium">Active mutual fund</th>
                 </tr>
               </thead>
-              <tbody className="text-white/80">
-                <tr className="border-t border-white/10">
+              <tbody className="text-ink/70">
+                <tr className="border-t border-slate-200">
                   <td className="px-3 py-2.5">Goal</td>
                   <td className="px-3 py-2.5">Match an index</td>
                   <td className="px-3 py-2.5">Beat a benchmark</td>
                 </tr>
-                <tr className="border-t border-white/10">
+                <tr className="border-t border-slate-200">
                   <td className="px-3 py-2.5">Typical fees</td>
                   <td className="px-3 py-2.5">Often very low</td>
                   <td className="px-3 py-2.5">Often higher</td>
                 </tr>
-                <tr className="border-t border-white/10">
+                <tr className="border-t border-slate-200">
                   <td className="px-3 py-2.5">Holdings</td>
                   <td className="px-3 py-2.5">Rules-based basket</td>
                   <td className="px-3 py-2.5">Manager discretion</td>
                 </tr>
-                <tr className="border-t border-white/10">
+                <tr className="border-t border-slate-200">
                   <td className="px-3 py-2.5">Outcome</td>
                   <td className="px-3 py-2.5">Market-like return − fees</td>
                   <td className="px-3 py-2.5">Can win or lose vs market</td>
@@ -115,7 +115,7 @@ export default function IndexVsMutualPage() {
             </table>
           </div>
 
-          <h2 className="font-display text-2xl font-bold text-white">Fees change the race</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Fees change the race</h2>
           <p>
             Active managers need to outperform by enough to cover higher{" "}
             <Link href="/blog/expense-ratio-explained" className="text-violet-soft underline">
@@ -129,7 +129,7 @@ export default function IndexVsMutualPage() {
             before choosing a “hot” active fund.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">When an active fund may still fit</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">When an active fund may still fit</h2>
           <p>
             Some investors accept higher costs for a strategy an index does not offer, or for a
             fund that fills a niche sleeve of a portfolio. The key is honesty about odds and costs —
@@ -141,7 +141,7 @@ export default function IndexVsMutualPage() {
             is often the simpler default.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">How to decide with math</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">How to decide with math</h2>
           <p>
             Assume the same gross return, plug each fund’s expense ratio into the{" "}
             <Link href="/" className="text-violet-soft underline">
@@ -156,8 +156,8 @@ export default function IndexVsMutualPage() {
           <FaqSection title="Index vs mutual fund FAQs" items={faqs} />
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-8 text-center">
-          <p className="mb-4 text-white/75">Compare fee drag on your contribution plan.</p>
+        <div className="mt-12 border-t border-slate-200 pt-8 text-center">
+          <p className="mb-4 text-ink/65">Compare fee drag on your contribution plan.</p>
           <CtaButton href="/expense-ratio-calculator" ariaLabel="Open expense ratio calculator" icon="arrow">
             COMPARE FEES
           </CtaButton>

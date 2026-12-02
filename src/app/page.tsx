@@ -177,18 +177,18 @@ export default function Home() {
           <h1 className="mb-2 font-display text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
             <span className="brand-gradient-text">{SITE_NAME}</span>
           </h1>
-          <p className="mb-6 max-w-2xl font-display text-lg font-semibold leading-snug text-white sm:text-xl md:text-2xl">
+          <p className="mb-6 max-w-2xl font-display text-lg font-semibold leading-snug text-ink sm:text-xl md:text-2xl">
             Project index fund growth before you invest another dollar
           </p>
 
           <IndexFundCalculator showYearTable defaultExpense="0.05" />
 
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink/70 sm:text-lg">
             Free investment growth calculator for index funds — contributions, compounding, and
             expense-ratio impact in one clear projection.
           </p>
 
-          <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-white/70 sm:gap-3">
+          <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-ink/60 sm:gap-3">
             <span
               className="inline-flex items-center gap-1.5"
               aria-label={`Rated ${SITE_RATING.ratingValue} out of 5`}
@@ -199,11 +199,11 @@ export default function Home() {
               </span>
               <span>({Number(SITE_RATING.ratingCount).toLocaleString()})</span>
             </span>
-            <span className="text-white/40">·</span>
+            <span className="text-ink/40">·</span>
             <span>Free</span>
-            <span className="text-white/40">·</span>
+            <span className="text-ink/40">·</span>
             <span>Web</span>
-            <span className="text-white/40">·</span>
+            <span className="text-ink/40">·</span>
             <span>Investment tool</span>
           </div>
         </div>
@@ -212,30 +212,30 @@ export default function Home() {
       <div className="container mx-auto max-w-6xl px-4 py-12">
         <section className="mb-16 grid gap-10 md:grid-cols-2 md:items-center">
           <div>
-            <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+            <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
               Free index fund calculator for long-term investors
             </h2>
-            <p className="mb-4 text-lg leading-relaxed text-white/80">
-              An <strong className="text-white">index fund calculator</strong> turns a savings plan
+            <p className="mb-4 text-lg leading-relaxed text-ink/70">
+              An <strong className="text-ink">index fund calculator</strong> turns a savings plan
               into a concrete ending balance. Enter what you have today, what you can add each month,
               how long you will stay invested, and a realistic expected return. Then subtract the
               fund’s expense ratio so the projection reflects costs you will actually pay.
             </p>
-            <p className="mb-4 leading-relaxed text-white/75">
+            <p className="mb-4 leading-relaxed text-ink/65">
               Top ranking investment calculators from sites like NerdWallet, SmartAsset, Calculator.net,
               and Investor.gov all answer the same core question: what could regular investing grow
               into over time? This tool is built for that intent — with one index-fund-specific
               advantage competitors often skip: fee drag is visible in the results, not hidden in the
               fine print.
             </p>
-            <p className="leading-relaxed text-white/75">
+            <p className="leading-relaxed text-ink/65">
               Whether you searched for an investment growth calculator, a returns estimator, or a way
               to model broad-market index investing, the workflow is the same: inputs on the left,
               results and chart on the right. No account. No brokerage soft-sell. Just planning math
               you can sanity-check against your goals.
             </p>
           </div>
-          <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+          <div className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200">
             <Image
               src={BRAND_HERO}
               alt="Index Fund Calculator — project investment growth, contributions, and returns"
@@ -248,12 +248,12 @@ export default function Home() {
         </section>
 
         <section className="mb-16">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             How to calculate index fund returns
           </h2>
-          <p className="mb-6 max-w-3xl leading-relaxed text-white/80">
+          <p className="mb-6 max-w-3xl leading-relaxed text-ink/70">
             People also ask how index fund returns compound. The formula behind every solid{" "}
-            <strong className="text-white">index fund returns calculator</strong> is straightforward
+            <strong className="text-ink">index fund returns calculator</strong> is straightforward
             once you use a net rate of return.
           </p>
           <ol className="mb-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -281,24 +281,24 @@ export default function Home() {
             ].map((step) => (
               <li key={step.n} className="border-t border-violet/40 pt-4">
                 <span className="font-display text-sm font-bold text-teal">{step.n}</span>
-                <h3 className="mt-2 font-display text-xl font-semibold text-white">{step.t}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/70">{step.d}</p>
+                <h3 className="mt-2 font-display text-xl font-semibold text-ink">{step.t}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink/60">{step.d}</p>
               </li>
             ))}
           </ol>
-          <div className="rounded-xl border border-white/10 bg-white/[0.03] p-5 sm:p-6">
-            <h3 className="mb-2 font-display text-lg font-semibold text-white">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+            <h3 className="mb-2 font-display text-lg font-semibold text-ink">
               Example: $10,000 start + $500/month for 20 years
             </h3>
-            <p className="mb-3 leading-relaxed text-white/75">
+            <p className="mb-3 leading-relaxed text-ink/65">
               At an 8% expected return and a 0.05% expense ratio, net growth is about 7.95% per year.
               Using the calculator defaults, that plan projects roughly{" "}
-              <strong className="text-white">$343,000</strong> ending balance: about{" "}
-              <strong className="text-white">$130,000</strong> contributed and about{" "}
+              <strong className="text-ink">$343,000</strong> ending balance: about{" "}
+              <strong className="text-ink">$130,000</strong> contributed and about{" "}
               <strong className="text-teal">$213,000</strong> from investment growth, with only a
               few thousand dollars of fee drag versus a zero-fee fund.
             </p>
-            <p className="leading-relaxed text-white/75">
+            <p className="leading-relaxed text-ink/65">
               Regular contributions dominate the outcome — which is why starting early usually beats
               waiting for a perfect entry day. Change the inputs above to match your own plan and
               compare a conservative return next to an optimistic one.
@@ -307,42 +307,42 @@ export default function Home() {
         </section>
 
         <section className="mb-16 max-w-3xl">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             How to use this index fund calculator
           </h2>
-          <p className="mb-6 leading-relaxed text-white/80">
+          <p className="mb-6 leading-relaxed text-ink/70">
             Ranking calculators explain each input because searchers need confidence in the numbers.
             Here is what every field means on this page:
           </p>
-          <ul className="space-y-4 text-white/80">
+          <ul className="space-y-4 text-ink/70">
             <li>
-              <h3 className="mb-1 font-display text-lg font-semibold text-white">
+              <h3 className="mb-1 font-display text-lg font-semibold text-ink">
                 Initial investment
               </h3>
-              <p className="text-sm leading-relaxed text-white/70">
+              <p className="text-sm leading-relaxed text-ink/60">
                 Cash you already have invested or can invest today. Even a modest starting balance
                 compounds for the full timeline.
               </p>
             </li>
             <li>
-              <h3 className="mb-1 font-display text-lg font-semibold text-white">Contribution</h3>
-              <p className="text-sm leading-relaxed text-white/70">
+              <h3 className="mb-1 font-display text-lg font-semibold text-ink">Contribution</h3>
+              <p className="text-sm leading-relaxed text-ink/60">
                 Recurring deposit — monthly paycheck investing or a yearly top-up. Toggle frequency
                 so the math matches how you actually save.
               </p>
             </li>
             <li>
-              <h3 className="mb-1 font-display text-lg font-semibold text-white">
+              <h3 className="mb-1 font-display text-lg font-semibold text-ink">
                 Years and expected return
               </h3>
-              <p className="text-sm leading-relaxed text-white/70">
+              <p className="text-sm leading-relaxed text-ink/60">
                 Time horizon and assumed annual market return before fees. Longer timelines amplify
                 small rate differences, so stress-test more than one return.
               </p>
             </li>
             <li>
-              <h3 className="mb-1 font-display text-lg font-semibold text-white">Expense ratio</h3>
-              <p className="text-sm leading-relaxed text-white/70">
+              <h3 className="mb-1 font-display text-lg font-semibold text-ink">Expense ratio</h3>
+              <p className="text-sm leading-relaxed text-ink/60">
                 The fund’s annual fee. Broad index funds are often well under 0.20%. Enter the
                 prospectus number so net return is honest.
               </p>
@@ -351,20 +351,20 @@ export default function Home() {
         </section>
 
         <section className="mb-16 max-w-3xl">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             What expected return should you assume?
           </h2>
-          <p className="mb-4 leading-relaxed text-white/80">
+          <p className="mb-4 leading-relaxed text-ink/70">
             People also ask what counts as a “good” investment return. Long-run U.S. equity indexes
             are often discussed in the high single digits annualized — but any single decade can be
             much higher or lower. Bond-heavy mixes usually assume less.
           </p>
-          <p className="mb-4 leading-relaxed text-white/75">
+          <p className="mb-4 leading-relaxed text-ink/65">
             A practical approach: run the calculator at 6%, 8%, and 10%. If your goal only works at
             the optimistic rate, the plan is fragile. If it still looks workable at 6%, you have
             more margin for market reality. Always remember this is a planning model, not a forecast.
           </p>
-          <p className="leading-relaxed text-white/75">
+          <p className="leading-relaxed text-ink/65">
             For definitions of indexing itself, read{" "}
             <Link href="/blog/what-is-an-index-fund" className="text-violet-soft underline">
               what is an index fund
@@ -378,24 +378,24 @@ export default function Home() {
         </section>
 
         <section className="mb-16 max-w-3xl">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             Index fund return formula (lump sum and contributions)
           </h2>
-          <p className="mb-4 leading-relaxed text-white/80">
+          <p className="mb-4 leading-relaxed text-ink/70">
             Index fund calculators use the same compounding math as other investment growth tools.
             For a lump sum with annual compounding, future value is roughly:
           </p>
-          <p className="mb-4 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 font-mono text-sm text-violet-soft">
+          <p className="mb-4 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 font-mono text-sm text-violet-soft">
             FV = P × (1 + r)<sup>t</sup>
           </p>
-          <p className="mb-4 leading-relaxed text-white/75">
-            where <strong className="text-white">P</strong> is the starting amount,{" "}
-            <strong className="text-white">r</strong> is the net annual return (expected return minus
-            expense ratio), and <strong className="text-white">t</strong> is years. With monthly
+          <p className="mb-4 leading-relaxed text-ink/65">
+            where <strong className="text-ink">P</strong> is the starting amount,{" "}
+            <strong className="text-ink">r</strong> is the net annual return (expected return minus
+            expense ratio), and <strong className="text-ink">t</strong> is years. With monthly
             contributions, each deposit compounds for fewer periods than the first dollar — the
             calculator sums that path period by period instead of guessing.
           </p>
-          <p className="leading-relaxed text-white/75">
+          <p className="leading-relaxed text-ink/65">
             That is why a $500 monthly contribution can matter more than a slightly higher assumed
             return. You can isolate compounding without fees on the{" "}
             <Link href="/compound-interest-calculator" className="text-violet-soft underline">
@@ -406,15 +406,15 @@ export default function Home() {
         </section>
 
         <section className="mb-16 max-w-3xl">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             Lump sum vs monthly investing
           </h2>
-          <p className="mb-4 leading-relaxed text-white/80">
+          <p className="mb-4 leading-relaxed text-ink/70">
             Searchers comparing SIP-style plans with one-time investing want a clear trade-off. A
             lump sum maximizes time in the market for money you already have. Monthly investing
             matches real paycheck cash flow and averages purchase prices over time.
           </p>
-          <p className="leading-relaxed text-white/75">
+          <p className="leading-relaxed text-ink/65">
             Use both fields together: put available cash in initial investment, then set a
             contribution you can sustain. Compare “contribution only” versus “larger lump sum, smaller
             monthly” scenarios to see which path fits your budget without changing the expected
@@ -424,15 +424,15 @@ export default function Home() {
 
         <section className="mb-16 grid gap-10 md:grid-cols-2 md:items-center">
           <div>
-            <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+            <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
               See fee impact on index fund growth
             </h2>
-            <p className="mb-4 leading-relaxed text-white/80">
+            <p className="mb-4 leading-relaxed text-ink/70">
               A payout-focused view answers the question most investors care about: “What do fees
               actually cost me?” The results panel shows fee drag versus a zero-expense scenario so
               you can feel the difference of 0.04% versus 0.75% over decades.
             </p>
-            <p className="mb-4 leading-relaxed text-white/75">
+            <p className="mb-4 leading-relaxed text-ink/65">
               SERP leaders talk about rate of return; fewer show the dollar cost of expense ratios
               on the same contribution plan. That gap is where this calculator earns its keep —
               especially when you open the dedicated{" "}
@@ -441,22 +441,22 @@ export default function Home() {
               </Link>{" "}
               for a side-by-side fee comparison.
             </p>
-            <ul className="space-y-3 text-white/80">
+            <ul className="space-y-3 text-ink/70">
               <li>
-                <strong className="text-white">Ending balance</strong> — projected value after
+                <strong className="text-ink">Ending balance</strong> — projected value after
                 contributions and compounding.
               </li>
               <li>
-                <strong className="text-white">Total contributed</strong> — cash you put in, separate
+                <strong className="text-ink">Total contributed</strong> — cash you put in, separate
                 from market growth.
               </li>
               <li>
-                <strong className="text-white">Fee drag</strong> — wealth left on the table versus a
+                <strong className="text-ink">Fee drag</strong> — wealth left on the table versus a
                 0% expense ratio.
               </li>
             </ul>
           </div>
-          <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+          <div className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200">
             <Image
               src={BRAND_FEATURE_2}
               alt="Chart showing how higher expense ratios reduce long-term index fund balances"
@@ -469,7 +469,7 @@ export default function Home() {
         </section>
 
         <section className="mb-16 grid gap-10 md:grid-cols-2 md:items-center">
-          <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+          <div className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200">
             <Image
               src={BRAND_FEATURE_4}
               alt="Year-by-year index fund balance table from the Index Fund Calculator"
@@ -480,15 +480,15 @@ export default function Home() {
             />
           </div>
           <div>
-            <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+            <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
               Year-by-year growth you can follow
             </h2>
-            <p className="mb-4 leading-relaxed text-white/80">
+            <p className="mb-4 leading-relaxed text-ink/70">
               Every projection includes an annual table so you can see when contributions dominate
               early years and when compounded growth takes over later — useful for retirement and
               goal planning.
             </p>
-            <p className="leading-relaxed text-white/75">
+            <p className="leading-relaxed text-ink/65">
               Scroll back to the calculator for the live table, or open the{" "}
               <Link href="/investment-growth-calculator" className="text-violet-soft underline">
                 investment growth calculator
@@ -499,10 +499,10 @@ export default function Home() {
         </section>
 
         <section className="mb-16">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             Related investment calculators
           </h2>
-          <p className="mb-8 max-w-3xl leading-relaxed text-white/80">
+          <p className="mb-8 max-w-3xl leading-relaxed text-ink/70">
             The same growth engine powers focused tools for common search intents — compound
             interest, expense ratios, and contribution-driven investment growth.
           </p>
@@ -527,10 +527,10 @@ export default function Home() {
               <Link
                 key={card.href}
                 href={card.href}
-                className="block border border-white/10 bg-white/[0.03] p-5 transition hover:border-violet/40"
+                className="block border border-slate-200 bg-slate-50 p-5 transition hover:border-violet/40"
               >
-                <h3 className="mb-2 font-display text-lg font-semibold text-white">{card.title}</h3>
-                <p className="text-sm leading-relaxed text-white/70">{card.body}</p>
+                <h3 className="mb-2 font-display text-lg font-semibold text-ink">{card.title}</h3>
+                <p className="text-sm leading-relaxed text-ink/60">{card.body}</p>
                 <span className="mt-3 inline-block text-sm font-semibold text-violet-soft">
                   Open tool →
                 </span>
@@ -540,16 +540,16 @@ export default function Home() {
         </section>
 
         <section className="mb-16 max-w-3xl">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             Who this calculator is for
           </h2>
-          <p className="mb-4 leading-relaxed text-white/80">
+          <p className="mb-4 leading-relaxed text-ink/70">
             This page is for long-term investors who want a clear projection before increasing 401(k),
             IRA, or taxable index contributions. It also helps beginners who understand indexing
             conceptually but need numbers — ending balance, contributions, and growth — before they
             commit to a monthly amount.
           </p>
-          <p className="leading-relaxed text-white/75">
+          <p className="leading-relaxed text-ink/65">
             It is not for day trading, options payoff math, or guaranteed-return products. Markets
             move; the chart assumes a steady rate so you can compare plans, not predict next year’s
             statement.
@@ -557,17 +557,17 @@ export default function Home() {
         </section>
 
         <section className="mb-16 max-w-3xl">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             Assumptions and limitations
           </h2>
-          <p className="mb-4 leading-relaxed text-white/80">
+          <p className="mb-4 leading-relaxed text-ink/70">
             Like Investor.gov and other educational calculators, this tool uses simplified
             compounding. It assumes a constant expected return, contributions at the start of each
             period, and an expense ratio subtracted from that return. It does not model taxes,
             inflation, account fees beyond the expense ratio, dividend reinvestment timing quirks, or
             sequence-of-returns risk.
           </p>
-          <p className="leading-relaxed text-white/75">
+          <p className="leading-relaxed text-ink/65">
             Treat every result as a planning estimate. Re-run with lower returns and higher fees if
             you want a cautious case. For product details, read{" "}
             <Link href="/how-it-works" className="text-violet-soft underline">
@@ -582,13 +582,13 @@ export default function Home() {
         </section>
 
         <section className="mb-16 max-w-3xl">
-          <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+          <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
             Index funds, fees, and what to read next
           </h2>
-          <p className="mb-4 leading-relaxed text-white/80">
+          <p className="mb-4 leading-relaxed text-ink/70">
             New to indexing? Start with definitions, then compare fund types, then dig into costs:
           </p>
-          <ul className="mb-4 list-disc space-y-2 pl-5 text-white/75">
+          <ul className="mb-4 list-disc space-y-2 pl-5 text-ink/65">
             <li>
               <Link href="/blog/what-is-an-index-fund" className="text-violet-soft underline">
                 What is an index fund?
@@ -611,7 +611,7 @@ export default function Home() {
         </section>
 
         <section className="mb-16 grid gap-10 md:grid-cols-2 md:items-center">
-          <div className="relative order-2 aspect-video overflow-hidden rounded-2xl border border-white/10 md:order-1">
+          <div className="relative order-2 aspect-video overflow-hidden rounded-2xl border border-slate-200 md:order-1">
             <Image
               src={BRAND_FEATURE_3}
               alt="Illustration of starting index fund investing early with regular contributions"
@@ -622,33 +622,33 @@ export default function Home() {
             />
           </div>
           <div className="order-1 md:order-2">
-            <h2 className="mb-4 font-display text-2xl font-bold text-white md:text-3xl">
+            <h2 className="mb-4 font-display text-2xl font-bold text-ink md:text-3xl">
               Why use this free index fund calculator
             </h2>
-            <ul className="space-y-4 text-white/80">
+            <ul className="space-y-4 text-ink/70">
               <li>
-                <h3 className="mb-1 font-display text-lg font-semibold text-white">
+                <h3 className="mb-1 font-display text-lg font-semibold text-ink">
                   Built for index investing
                 </h3>
-                <p className="text-sm leading-relaxed text-white/70">
+                <p className="text-sm leading-relaxed text-ink/60">
                   Contributions, expected return, and expense ratio in one place — not a generic
                   interest toy that ignores fees.
                 </p>
               </li>
               <li>
-                <h3 className="mb-1 font-display text-lg font-semibold text-white">
+                <h3 className="mb-1 font-display text-lg font-semibold text-ink">
                   Chart + year-by-year table
                 </h3>
-                <p className="text-sm leading-relaxed text-white/70">
+                <p className="text-sm leading-relaxed text-ink/60">
                   See growth visually, hover for yearly stats, then expand the table when you want
                   every year’s balance.
                 </p>
               </li>
               <li>
-                <h3 className="mb-1 font-display text-lg font-semibold text-white">
+                <h3 className="mb-1 font-display text-lg font-semibold text-ink">
                   Educational, not a sales funnel
                 </h3>
-                <p className="text-sm leading-relaxed text-white/70">
+                <p className="text-sm leading-relaxed text-ink/60">
                   We do not sell funds or open accounts. Use the numbers to compare your own options
                   and contribution plans.
                 </p>

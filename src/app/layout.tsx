@@ -39,7 +39,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
-  themeColor: "#030A08",
+  themeColor: "#FFFFFF",
   viewportFit: "cover",
   interactiveWidget: "resizes-visual",
 };
@@ -134,16 +134,16 @@ export default function RootLayout({
       lang="en"
       suppressHydrationWarning
       className={`${outfit.variable} ${sora.variable}`}
-      style={{ backgroundColor: "#030A08", colorScheme: "dark" }}
+      style={{ backgroundColor: "#FFFFFF", colorScheme: "light" }}
     >
       <head>
         <meta name="mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-        <meta name="theme-color" content="#030A08" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <meta name="theme-color" content="#FFFFFF" />
         <style
           dangerouslySetInnerHTML={{
             __html:
-              "html,body{background-color:#030A08!important;color-scheme:dark}#__next,main{background-color:transparent}",
+              "html,body{background-color:#FFFFFF!important;color-scheme:light}#__next,main{background-color:transparent}",
           }}
         />
         <link rel="icon" href={`/favicon.ico?v=${ASSET_VERSION}`} type="image/x-icon" sizes="48x48" />
@@ -160,7 +160,7 @@ export default function RootLayout({
       </head>
       <body
         className="font-sans antialiased text-ink min-h-screen flex flex-col bg-brand site-atmosphere"
-        style={{ backgroundColor: "#030A08" }}
+        style={{ backgroundColor: "#FFFFFF" }}
         suppressHydrationWarning
       >
         <MobileMenuProvider>

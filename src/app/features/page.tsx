@@ -76,15 +76,15 @@ export default function FeaturesPage() {
     <>
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Features", href: "/features" }]} />
       <div className="container mx-auto max-w-5xl px-4 pb-12 pt-8">
-        <h1 className="mb-3 font-display text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mb-3 font-display text-3xl font-bold text-ink md:text-4xl">
           Index Fund Calculator features
         </h1>
-        <p className="mb-10 max-w-2xl text-lg text-white/80">
+        <p className="mb-10 max-w-2xl text-lg text-ink/70">
           Built to rank for — and actually solve — index fund calculator searches: clear growth math,
           fee awareness, and related tools for compounding and investment planning.
         </p>
 
-        <div className="relative mb-12 aspect-video overflow-hidden rounded-2xl border border-white/10">
+        <div className="relative mb-12 aspect-video overflow-hidden rounded-2xl border border-slate-200">
           <Image
             src={BRAND_FEATURE_2}
             alt="Index Fund Calculator showing fee impact and growth projection features"
@@ -97,14 +97,14 @@ export default function FeaturesPage() {
 
         <ul className="mb-14 grid gap-6 sm:grid-cols-2">
           {features.map((f) => (
-            <li key={f.title} className="border border-white/10 bg-white/[0.03] p-5">
-              <h2 className="mb-2 font-display text-xl font-semibold text-white">{f.title}</h2>
-              <p className="text-sm leading-relaxed text-white/70">{f.body}</p>
+            <li key={f.title} className="border border-slate-200 bg-slate-50 p-5">
+              <h2 className="mb-2 font-display text-xl font-semibold text-ink">{f.title}</h2>
+              <p className="text-sm leading-relaxed text-ink/60">{f.body}</p>
             </li>
           ))}
         </ul>
 
-        <div className="relative mb-14 aspect-video overflow-hidden rounded-2xl border border-white/10">
+        <div className="relative mb-14 aspect-video overflow-hidden rounded-2xl border border-slate-200">
           <Image
             src={BRAND_FEATURE_4}
             alt="Yearly growth table feature in Index Fund Calculator"

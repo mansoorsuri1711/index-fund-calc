@@ -63,10 +63,10 @@ export default function WhatIsIndexFundPage() {
           datePublished={DATE}
           image={`${SITE_ORIGIN}${BRAND_HERO}`}
         />
-        <h1 className="mb-4 font-display text-3xl font-bold text-white md:text-4xl">{TITLE}</h1>
-        <p className="mb-6 text-sm text-white/50">Updated October 23, 2026 · 10 min read</p>
+        <h1 className="mb-4 font-display text-3xl font-bold text-ink md:text-4xl">{TITLE}</h1>
+        <p className="mb-6 text-sm text-ink/45">Updated October 23, 2026 · 10 min read</p>
 
-        <div className="relative mb-8 aspect-video overflow-hidden rounded-2xl border border-white/10">
+        <div className="relative mb-8 aspect-video overflow-hidden rounded-2xl border border-slate-200">
           <Image
             src={BRAND_HERO}
             alt="Beginner-friendly illustration of what an index fund is and how it tracks markets"
@@ -77,16 +77,16 @@ export default function WhatIsIndexFundPage() {
           />
         </div>
 
-        <div className="space-y-6 text-base leading-relaxed text-white/85">
+        <div className="space-y-6 text-base leading-relaxed text-ink/75">
           <p>
-            If you searched <strong className="text-white">what is an index fund</strong>, you are
+            If you searched <strong className="text-ink">what is an index fund</strong>, you are
             asking about one of the simplest ways to own a slice of the stock or bond market. An
             index fund does not try to outsmart Wall Street analysts. It aims to{" "}
             <em>track</em> a published index — a rules-based list of securities — as closely as
             possible after costs.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">How an index fund works</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">How an index fund works</h2>
           <p>
             A market index (for example, a large-cap U.S. stock index) lists companies and weights.
             The fund manager buys those holdings — or a representative sample — so the fund’s return
@@ -101,7 +101,7 @@ export default function WhatIsIndexFundPage() {
             for the same reason — it is the definition investors keep searching for.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">Why costs stay relatively low</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Why costs stay relatively low</h2>
           <p>
             Passive tracking needs less research staffing than stock-picking. Lower operating costs
             show up as lower{" "}
@@ -116,7 +116,7 @@ export default function WhatIsIndexFundPage() {
             to see dollar impact on a contribution plan.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">What index funds are not</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">What index funds are not</h2>
           <p>
             An index fund is not risk-free. Equity funds can drop sharply in recessions. Bond index
             funds can lose value when interest rates rise. Diversification reduces single-company
@@ -124,7 +124,7 @@ export default function WhatIsIndexFundPage() {
             it aims to match it before and after reasonable fees.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">
+          <h2 className="font-display text-2xl font-bold text-ink">
             How to think about returns with a calculator
           </h2>
           <p>
@@ -137,7 +137,7 @@ export default function WhatIsIndexFundPage() {
             rate, include the fund’s expense ratio, and focus on contributions you can sustain.
           </p>
 
-          <h2 className="font-display text-2xl font-bold text-white">Who index funds often fit</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Who index funds often fit</h2>
           <ul className="list-disc space-y-2 pl-5">
             <li>Long-term investors who want broad diversification without picking stocks</li>
             <li>Retirement savers using IRAs or workplace plans that offer index options</li>
@@ -159,8 +159,8 @@ export default function WhatIsIndexFundPage() {
           <FaqSection title="Index fund FAQs" items={faqs} />
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-8 text-center">
-          <p className="mb-4 text-white/75">Project your own contribution plan next.</p>
+        <div className="mt-12 border-t border-slate-200 pt-8 text-center">
+          <p className="mb-4 text-ink/65">Project your own contribution plan next.</p>
           <CtaButton href="/#calculator" ariaLabel="Open index fund calculator" icon="arrow">
             OPEN CALCULATOR
           </CtaButton>

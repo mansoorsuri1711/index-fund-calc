@@ -25,7 +25,7 @@ export default function AboutPage() {
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About Us", href: "/about-us" }]} />
       <div className="container mx-auto max-w-4xl px-4 pb-10 pt-8">
         <div className="mb-10 flex flex-col items-start gap-8 md:flex-row">
-          <div className="relative h-40 w-40 flex-shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-brand-soft">
+          <div className="relative h-40 w-40 flex-shrink-0 overflow-hidden rounded-2xl border border-slate-200 bg-brand-soft">
             <Image
               src={BRAND_LOGO}
               alt="Index Fund Calculator logo"
@@ -36,10 +36,10 @@ export default function AboutPage() {
             />
           </div>
           <div>
-            <h1 className="mb-4 font-display text-3xl font-bold text-white md:text-4xl">
+            <h1 className="mb-4 font-display text-3xl font-bold text-ink md:text-4xl">
               About {SITE_NAME}
             </h1>
-            <p className="text-lg leading-relaxed text-white/80">
+            <p className="text-lg leading-relaxed text-ink/70">
               {SITE_NAME} is a free web tool on {SITE_DOMAIN} that helps investors project index fund
               growth, understand compounding, and see how expense ratios affect long-term balances.
               We are not a brokerage and we do not sell investments.
@@ -47,8 +47,8 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <section className="mb-10 space-y-4 text-white/80 leading-relaxed">
-          <h2 className="font-display text-2xl font-bold text-white">What we build</h2>
+        <section className="mb-10 space-y-4 text-ink/70 leading-relaxed">
+          <h2 className="font-display text-2xl font-bold text-ink">What we build</h2>
           <p>
             The core product is an{" "}
             <Link href="/" className="text-violet-soft underline">
@@ -69,7 +69,7 @@ export default function AboutPage() {
             . Supporting guides cover what index funds are, how they compare to mutual funds, and
             why fees matter — topics people actually search.
           </p>
-          <h2 className="font-display text-2xl font-bold text-white">Our approach</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Our approach</h2>
           <p>
             Clear math, honest disclaimers, and no fake return guarantees. Markets involve risk.
             Use the calculator for education and planning, then decide for yourself with a licensed

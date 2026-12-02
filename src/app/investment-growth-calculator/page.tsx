@@ -44,10 +44,10 @@ export default function InvestmentGrowthPage() {
         ]}
       />
       <div className="container mx-auto max-w-6xl px-4 pb-12 pt-8">
-        <h1 className="mb-3 font-display text-3xl font-bold text-white md:text-4xl">
+        <h1 className="mb-3 font-display text-3xl font-bold text-ink md:text-4xl">
           Investment growth calculator
         </h1>
-        <p className="mb-8 max-w-2xl text-lg text-white/80">
+        <p className="mb-8 max-w-2xl text-lg text-ink/70">
           Visualize how consistent investing can grow a portfolio — the same intent behind popular
           tools from NerdWallet, iShares, and Fidelity-style growth calculators.
         </p>
@@ -64,10 +64,10 @@ export default function InvestmentGrowthPage() {
 
         <section className="mt-14 grid gap-10 md:grid-cols-2 md:items-center">
           <div>
-            <h2 className="mb-4 font-display text-2xl font-bold text-white">
+            <h2 className="mb-4 font-display text-2xl font-bold text-ink">
               Contributions drive most of the outcome
             </h2>
-            <p className="leading-relaxed text-white/80">
+            <p className="leading-relaxed text-ink/70">
               For many savers, the monthly deposit matters more than shaving a few basis points off
               an assumed return. Use the yearly table to see when growth starts to outpace new
               contributions — then stress-test a lower return on the{" "}
@@ -77,7 +77,7 @@ export default function InvestmentGrowthPage() {
               .
             </p>
           </div>
-          <div className="relative aspect-video overflow-hidden rounded-2xl border border-white/10">
+          <div className="relative aspect-video overflow-hidden rounded-2xl border border-slate-200">
             <Image
               src={BRAND_FEATURE_4}
               alt="Yearly investment growth table showing balance building over time"
